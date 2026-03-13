@@ -1,0 +1,2 @@
+# SMART-INVENTORY-SYSTEM
+IT TELLS ABOUT US THE STOCKS available in the library.
